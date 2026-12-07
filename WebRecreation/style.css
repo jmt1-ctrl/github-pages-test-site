@@ -1,0 +1,141 @@
+/* General Site CSS */
+/* Website Body */
+body{
+    background-color: rgb(179, 175, 175);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+/* Website Header */
+.header{
+    background-color: grey;
+    order: 0;
+}
+.headergrid{
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+}
+.headergrid > div{
+   background-color: grey;
+   padding: 2em;
+   grid-column: span 4;
+}
+/* Navigation Bar */
+nav{
+    background-color: grey;
+    text-align: center;
+    order: 1;
+}
+.navgrid{
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr);
+}
+.navgrid > div{
+   background-color: grey; /* Coloured red for debugging purposes*/
+   padding: 1em;
+   border: 1px solid black
+}
+.navgrid > div:hover{
+   background-color: white; /* Coloured yellow for debugging purposes*/
+   padding: 1em;
+   border: 1px solid black;
+   cursor: pointer;
+
+   transition-property: background-color;
+   transition-duration: 1s;
+}
+/* Website Main Content */
+main{
+    background-color:rgb(179, 175, 175);
+    text-align: center;
+    order: 2;
+    flex: 1;
+}
+h1{
+    text-align: center;
+}
+.center{
+    text-align: center;
+}
+details {
+  text-align: center;
+}
+details ul {
+  display: table;        
+  margin: 0 auto;        
+  text-align: left;      
+  padding-left: 1.2em;  
+}
+/* Website Footer */
+footer{
+    background-color: grey;
+    text-align: center;
+    order: 3;
+}
+/* End of General Site CSS */
+
+/* Gallery Page CSS */
+.gallerygrid{
+    display: grid; 
+    text-align: center;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em;
+    padding: 3em;
+    grid-auto-rows: minmax(100px, auto);
+}
+.gallerygrid > div{
+   background-color: grey;
+   grid-row: span 3;
+   border: 1px solid black
+}
+
+@media screen and (max-width: 700px) {
+    .gallerygrid img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+/* End of Gallery Page CSS */
+
+/* Contact Page CSS */
+
+/* End of Contact Page CSS */
+
+.highlight {
+    outline: 3ps dashed tomato;
+}
+
+/* Main Page Tabs CSS */
+.tab-btn {
+  padding: 10px 16ps;
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+.tab-panel { display: none; }
+.tab-panel.active {display: block; }
+/* End of Main Page Tabs CSS */
+
+/* Contact Form CSS */
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.contactformcenter{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

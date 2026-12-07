@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | JMT - Portfolio</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header class="center"> 
+    <div class ="headergrid"> 
+    <div class ="headertitle">JMT - Portfolio</div>
+    </div>
+</header>
+<nav>   
+    <div class ="navgrid">
+        <div> <a href="http://127.0.0.1:5500/index.html" class="home">Home</a> </div>
+        <div> <a href="http://127.0.0.1:5500/about.html" class="about">About</a> </div>
+        <div> <a href="http://127.0.0.1:5500/gallery.html" class="gallery">Gallery</a> </div>
+        <div> <a href="http://127.0.0.1:5500/contact.html" class="contact">Contact</a></div>
+    </div>
+</nav>
+    <main>
+        <div class="contactformcenter">
+            <h1>Contact</h1>
+            <form id="contact-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="4"  maxlength="300" required></textarea>
+
+            <button type="submit">Send</button>
+            </form>
+            <p id="char-count">0 / 300</p>
+            <p id="form-status"></p>
+        </div>
+
+        <p> <button id="copy-email" type="button">Copy Email</button> </p>
+        
+        <a href="https://github.com/jmt1-ctrl">
+        <img alt="Static Badge" src="images/github-badge.svg" /> </a>
+    </main>
+<footer>
+   <p>&copy; <span id="year"></span>. Designed by JMT.<br> No generative AI was used to make this website. <br>
+    <a href="https://picsum.dev/">Placeholder images from PicSum:DEV</a> </p>
+    <!-- Badges from  web.badges.world -->
+          <!-- Any Browser Badge -->
+     <img src="images/any-browser-logo.png" />
+             <!-- Linux Badge -->
+    <a href="https://kernel.org">
+        <img src="images/linux-logo.png" />
+    </a>
+        <!-- Apple Badge -->
+         <a href="https://apple.com">
+            <img src="images/apple-logo.gif" />
+         </a>
+        <!-- Windows Badge -->
+     <a href="https://microsoft.com">
+     <img src="images/windows-logo.png" />
+     </a>
+     <br>
+    <!-- Firefox Badge -->
+    <a href="https://firefox.com">
+    <img src= "images/firefox-badge.png" />
+    </a>
+    <!-- CSS Badge -->
+    <img src="images/css-badge.gif" />
+    <!-- HTML Badge -->
+     <img src="images/html-badge.png" />
+    <!-- Canadian Badge -->
+     <a href="https://canada.ca">
+        <img src="images/Canadianbadge.gif" />
+      </a>
+     <br>
+     <!-- Badges from 88x31.nl -->
+      <!-- Visual Studio Code Badge -->
+       <a href="https://code.visualstudio.com">
+     <img src="https://88x31.nl/gifs/vscbutton.gif" />
+      </a>
+      <!-- Mobile Supported Badge -->
+      <img src="images/mobile-badge.png" />
+</footer>
+</body>
+</html>
