@@ -90,6 +90,7 @@ footer{
    border: 1px solid black
 }
 
+/* Image grid size for mobile site */
 @media screen and (max-width: 700px) {
     .gallerygrid {
     grid-template-columns: 1fr;
@@ -148,6 +149,7 @@ footer{
   align-items: center;
 }
 
+/* Font size for mobile site */
 @media (max-width: 700px){
   main {
     font-size: 12px;
