@@ -91,9 +91,17 @@ footer{
 }
 
 @media screen and (max-width: 700px) {
-    .gallerygrid img {
-    max-width: 100%;
-    height: auto;
+    .gallerygrid {
+    grid-template-columns: 1fr;
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+  }
+
+  .gallerygrid img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
   }
 }
 /* End of Gallery Page CSS */
