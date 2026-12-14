@@ -5,7 +5,7 @@ if(yearSpan) {
     yearSpan.textContent = new Date().getFullYear();
 }
 
-//Copy email button (Less)
+// ===== Copy email button (Lesson 6)=====
 const copyEmailBtn = document.querySelector("#copy-email");
 
 if (copyEmailBtn) {
